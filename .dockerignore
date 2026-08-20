@@ -1,0 +1,40 @@
+# Ignorar archivos de configuración de entorno local
+# .env
+.env.prod
+
+# Ignorar dependencias locales y archivos de desarrollo
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorar configuraciones de Firebase locales
+.firebase/
+.firebase.*
+
+# Ignorar carpetas específicas de control de versiones
+.git
+.gitignore
+.gitattributes
+
+# Ignorar archivos de configuración de desarrollo
+.vscode
+.DS_Store
+
+# Ignorar archivos de configuración de ESLint y Prettier
+.eslintrc.*
+.prettierrc*
+
+# Ignorar archivos de configuración específicos de Docker y Vite
+Dockerfile
+firebase.json
+# vite.config.js
+
+# Ignorar configuraciones y archivos de build de React
+build
+dist
+
+# Ignorar cualquier archivo temporal o de configuración local
+.idea
+tmp
+*.log
